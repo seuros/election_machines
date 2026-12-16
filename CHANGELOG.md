@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.3](https://github.com/seuros/election_machines/compare/election_machines/v0.5.2...election_machines/v0.5.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** require lease-machines 0.8 and matryona-machines 0.7 ([8334659](https://github.com/seuros/election_machines/commit/8334659aef62dcecb4157fb07cbab4eae3252d25))
+
 ## [0.5.2](https://github.com/seuros/election_machines/compare/election_machines/v0.5.1...election_machines/v0.5.2) (2026-11-16)
 
 
