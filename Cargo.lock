@@ -114,9 +114,9 @@ checksum = "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb"
 
 [[package]]
 name = "lease-machines"
-version = "0.8.0"
+version = "0.8.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "228315ba0026947ebd2363ff1bcc784ce55ebd631f493b5d3bc6154c0b419c7a"
+checksum = "40ccaddef4614ccfac09d9c95e561c32699069f4f4531a1e8d47ad0d631fd4a5"
 dependencies = [
  "periscope-machines",
 ]
