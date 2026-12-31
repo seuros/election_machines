@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2](https://github.com/seuros/election_machines/compare/election-machines-v0.5.1...election-machines-v0.5.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([2606553](https://github.com/seuros/election_machines/commit/2606553a2de15c8510a92f4c89326b5dd0b3c0e3))
+
 ## [0.5.1](https://github.com/seuros/election_machines/compare/election-machines-v0.5.0...election-machines-v0.5.1) (2026-11-16)
 
 
